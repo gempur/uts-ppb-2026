@@ -1,0 +1,89 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Scale group to prevent clipping (approx 60% size) -->
+    <group
+        android:translateX="21.6"
+        android:translateY="21.6"
+        android:scaleX="0.6"
+        android:scaleY="0.6">
+
+        <!-- Main Box Shadow (Bottom) -->
+        <path
+            android:pathData="M20,75 L54,95 L88,75 L88,80 L54,100 L20,80 Z"
+            android:fillColor="#33000000" />
+
+        <!-- Box Body - Right Face -->
+        <path android:pathData="M54,55 L88,35 L88,75 L54,95 Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:startX="54" android:startY="65"
+                    android:endX="88" android:endY="65"
+                    android:type="linear">
+                    <item android:offset="0" android:color="#8D6E63" />
+                    <item android:offset="1" android:color="#6D4C41" />
+                </gradient>
+            </aapt:attr>
+        </path>
+
+        <!-- Box Body - Left Face -->
+        <path android:pathData="M20,75 L54,95 L54,55 L20,35 Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:startX="20" android:startY="65"
+                    android:endX="54" android:endY="65"
+                    android:type="linear">
+                    <item android:offset="0" android:color="#795548" />
+                    <item android:offset="1" android:color="#5D4037" />
+                </gradient>
+            </aapt:attr>
+        </path>
+
+        <!-- Box Top Flaps -->
+        <path android:pathData="M20,35 L54,55 L88,35 L54,15 Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:startX="54" android:startY="15"
+                    android:endX="54" android:endY="55"
+                    android:type="linear">
+                    <item android:offset="0" android:color="#D7CCC8" />
+                    <item android:offset="1" android:color="#A1887F" />
+                </gradient>
+            </aapt:attr>
+        </path>
+
+        <!-- Packaging Tape (Top) -->
+        <path
+            android:pathData="M48,31 L60,37 L40,47 L28,41 Z"
+            android:fillAlpha="0.6"
+            android:fillColor="#FFE082" />
+
+        <!-- Packaging Tape (Side) -->
+        <path
+            android:pathData="M51,53 L57,56 L57,93 L51,90 Z"
+            android:fillAlpha="0.4"
+            android:fillColor="#FFD54F" />
+
+        <!-- Realistic Creases / Lines -->
+        <path
+            android:pathData="M54,55 L54,95"
+            android:strokeColor="#3E2723"
+            android:strokeAlpha="0.3"
+            android:strokeWidth="1" />
+        <path
+            android:pathData="M54,55 L88,35"
+            android:strokeColor="#3E2723"
+            android:strokeAlpha="0.2"
+            android:strokeWidth="0.5" />
+        <path
+            android:pathData="M54,55 L20,35"
+            android:strokeColor="#3E2723"
+            android:strokeAlpha="0.2"
+            android:strokeWidth="0.5" />
+
+    </group>
+</vector>
